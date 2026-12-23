@@ -1,6 +1,6 @@
 # Hi, I'm Alind 👋
 
-**Exploring open source.**
+**Building projects and contributing across open source.**
 
 ![Open Source](https://img.shields.io/badge/Open%20Source-1f6feb?style=for-the-badge)
 
