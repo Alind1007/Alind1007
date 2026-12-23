@@ -1,4 +1,4 @@
-# Hi, I'm Alind 👋
+# Hi, I'm Alind 
 
 **Building projects and contributing across open source.**
 
