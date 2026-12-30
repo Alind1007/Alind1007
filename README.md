@@ -17,14 +17,14 @@
 ## <img src="assets/arcade/gamepad.svg" width="30" alt=""> Choose a world
 
 <p align="center">
-  <a href="https://alind1007.github.io/mathphrase/#q=%5Csqrt%7Bx%7D%2By&amp;lang=en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/mathphrase-still.svg"><img src="assets/arcade/mathphrase.svg" width="348" alt="Mathphrase · Hear an equation"></picture></a>
-  <a href="https://alind1007.github.io/3D-World/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/meridian-still.svg"><img src="assets/arcade/meridian.svg" width="348" alt="Meridian · Play the 3D adventure"></picture></a>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/mathphrase-still.svg"><img src="assets/arcade/mathphrase.svg" width="348" alt="Mathphrase · Hear an equation"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/meridian-still.svg"><img src="assets/arcade/meridian.svg" width="348" alt="Meridian · Play the 3D adventure"></picture>
 </p>
 
 <details>
 <summary><b>Sound check</b> · Can you hear where the square root ends?</summary>
 
-Open [equation A](https://alind1007.github.io/mathphrase/#q=%5Csqrt%7Bx%7D%2By&lang=en) and [equation B](https://alind1007.github.io/mathphrase/#q=%5Csqrt%7Bx%2By%7D&lang=en). Press **Listen** on each page. Try to tell which equation keeps the y inside the root.
+Compare equation A (`\sqrt{x}+y`) and equation B (`\sqrt{x+y}`). Try to tell which equation keeps the y inside the root.
 
 <details>
 <summary>Reveal the answer and both transcripts</summary>
