@@ -1,27 +1,24 @@
-<a href="https://alind1007.github.io/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 650px)" srcset="assets/arcade/island-mobile-still.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/island-still.svg">
-    <source media="(max-width: 650px)" srcset="assets/arcade/island-mobile.svg">
-    <img width="100%" src="assets/arcade/island.svg" alt="Alind Sharma · Merge conflicts fear me. A pixel snake in sunglasses guards my floating island. Open my portfolio.">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 650px)" srcset="assets/arcade/island-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/island-still.svg">
+  <source media="(max-width: 650px)" srcset="assets/arcade/island-mobile.svg">
+  <img width="100%" src="assets/arcade/island.svg" alt="Alind Sharma · Merge conflicts fear me. A pixel snake in sunglasses guards my floating island.">
+</picture>
 
 <p align="center">
   I’m <b>Alind</b>. I make equations speak, build worlds you can walk through and fix bugs in open source.
 </p>
 
 <p align="center">
-  <a href="https://alind1007.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Alind1007?tab=repositories"><b>Repositories</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/search?q=author%3AAlind1007+is%3Apr+is%3Amerged+is%3Apublic+-user%3AAlind1007&amp;type=pullrequests"><b>Merged PRs</b></a>
 </p>
 
 ## <img src="assets/arcade/gamepad.svg" width="30" alt=""> Choose a world
 
 <p align="center">
-  <a href="https://alind1007.github.io/mathphrase/#q=%5Csqrt%7Bx%7D%2By&amp;lang=en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/mathphrase-still.svg"><img src="assets/arcade/mathphrase.svg" width="260" alt="Mathphrase · Hear an equation"></picture></a>
-  <a href="https://alind1007.github.io/3D-World/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/meridian-still.svg"><img src="assets/arcade/meridian.svg" width="260" alt="Meridian · Play the 3D adventure"></picture></a>
-  <a href="https://alind1007.github.io/village.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/studio-still.svg"><img src="assets/arcade/studio.svg" width="260" alt="My studio · Visit my 3D village"></picture></a>
+  <a href="https://alind1007.github.io/mathphrase/#q=%5Csqrt%7Bx%7D%2By&amp;lang=en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/mathphrase-still.svg"><img src="assets/arcade/mathphrase.svg" width="348" alt="Mathphrase · Hear an equation"></picture></a>
+  <a href="https://alind1007.github.io/3D-World/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/arcade/meridian-still.svg"><img src="assets/arcade/meridian.svg" width="348" alt="Meridian · Play the 3D adventure"></picture></a>
 </p>
 
 <details>
@@ -127,7 +124,7 @@ Zoom changes the scale. Every copy lost exactly the same mask, so check what the
 </details>
 </details>
 
-[Open source case studies](https://alind1007.github.io/#contributions) · [How I fixed Rollup’s output order](https://github.com/rollup/rollup/pull/6799) · [Check a project’s AI policy](https://github.com/Alind1007/agents-welcome)
+[How I fixed Rollup’s output order](https://github.com/rollup/rollup/pull/6799) · [Check a project’s AI policy](https://github.com/Alind1007/agents-welcome)
 
 ## <img src="assets/arcade/blocks.svg" width="30" alt=""> Contribution skyline
 
@@ -145,11 +142,15 @@ Zoom changes the scale. Every copy lost exactly the same mask, so check what the
 
 Each block represents a day on my public GitHub calendar. This snapshot shows 1,490 contributions, 244 merged PRs and 63 upstream repositories. Time runs from left to right, one week per column. Height uses a logarithmic scale so a day with one contribution is still visible. The PR and repository counts cover public merges outside my account as of 30 December 2026.
 
-[See the project breakdown](https://alind1007.github.io/#contributions) · [Explore my repositories](https://github.com/Alind1007?tab=repositories)
+[Browse all public merges](https://github.com/search?q=author%3AAlind1007+is%3Apr+is%3Amerged+is%3Apublic+-user%3AAlind1007&type=pullrequests)
 
 </details>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,django,git,github" width="284" alt="Python, TypeScript, JavaScript, React, Django, Git and GitHub"><br><br>
   <i>Read the issue twice, write the fix once.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Alind1007&amp;style=for-the-badge&amp;color=6546b5&amp;label=Profile+views" alt="Approximate profile views, including repeat visits">
 </p>
